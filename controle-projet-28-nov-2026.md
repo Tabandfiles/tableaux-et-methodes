@@ -37,7 +37,7 @@ Une nouvelle page `catalogue.html` a été créée comme référence actualisée
 
 ## Segmentation nationale créée
 
-Le document `segmentation-prospection-nationale-28-nov-2026.md` répartit les activités publiées en quatre catégories qui se chevauchent : plomberie/chauffage/climatisation/ventilation (31), maintenance industrielle/technique (19), équipements sportifs/loisirs/collectivités (11), bâtiment/travaux/rénovation (14).
+Le document `segmentation-prospection-nationale-28-nov-2026.md` répartit les activités publiées en catégories qui se chevauchent : plomberie/chauffage/climatisation/ventilation (31), maintenance industrielle/technique (19), sport/loisirs explicitement mentionnés (3), collectivités/établissements explicitement mentionnés (3), bâtiment/travaux/rénovation (14). Le premier comptage « équipements sportifs/loisirs/collectivités » (11) a été resserré après contrôle des libellés : le mot générique « équipement » pouvait classer à tort des activités techniques comme sportives.
 
 Ces nombres sont des étiquettes de recherche tirées des descriptions officielles, pas des besoins, intentions d'achat ou scores de qualification.
 
@@ -53,3 +53,8 @@ Ces nombres sont des étiquettes de recherche tirées des descriptions officiell
 ## Garde-fous
 
 Aucun e-mail commercial envoyé, aucun appel effectué, aucun formulaire soumis, aucune dépense engagée et aucun engagement juridique pris. Aucun besoin de prospect n'est présenté comme confirmé.
+
+
+## Vérification de publication
+
+Le workflow GitHub Pages n°215 (run ID `46175294982`) a terminé avec la conclusion `success`. Après déploiement, la page d'accueil, `catalogue.html` et le sitemap ont été relus sur le domaine public. Le nouveau catalogue HTML répond et affiche la date du 28/11/2026 ; le sitemap contient deux URL (accueil et catalogue HTML). Le PDF du 25/11 est conservé comme version antérieure.
