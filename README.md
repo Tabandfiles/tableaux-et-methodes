@@ -6,7 +6,7 @@ Création à distance de tableaux de suivi sur mesure pour artisans, petites ent
 - **Contact :** tabsandmethod@gmail.com
 - **Dépôt :** https://github.com/Tabandfiles/tableaux-et-methodes
 
-## État du projet au 27 novembre 2026
+## État du projet au 28 novembre 2026
 
 Le 25/11/2026, le Tableau simple a été porté en v1.1 après découverte d'une zone d'impression trop courte dans la version vierge : elle s'arrêtait à A1:I24 et n'imprimait que 20 lignes. La zone a été étendue à A1:I54 ; le nouvel export PDF montre les 50 lignes prévues sur deux pages de tableau. Le pack de contrôle v1.1 reste local au projet et n'est pas publié en téléchargement public. Les essais interactifs au clic, le test utilisateur extérieur, Excel et l'impression physique restent à réaliser.
 
@@ -131,3 +131,10 @@ Le 27/11/2026, SANCYTI (La Chevrolière, Pays de la Loire) a été ajouté aprè
 Le 27/11/2026, le pack de travail Tableau simple v1.1 (archive locale du 25/11, non publiée dans le dépôt) a été contrôlé à nouveau sans modification des originaux : intégrité ZIP valide, deux fichiers ODS ouvrables et convertibles en PDF avec LibreOffice en mode sans interface, trois feuilles (Guide, Suivi, Listes) par fichier, deux définitions de validation et 100 références de cellules validées par fichier. Les plages d'impression observées sont Guide A1:F12 et Suivi A1:I12 pour la démonstration, Guide A1:F12 et Suivi A1:I54 pour le vierge. Les exports obtenus comportent respectivement 2 et 3 pages A4. Ces contrôles structurels et de conversion ne remplacent pas les tests interactifs au clic, les saisies interdites, le test utilisateur extérieur, Excel ou l'impression physique.
 
 - [Contrôle du projet et de la prospection du 27 novembre](controle-projet-27-nov-2026.md)
+
+
+## Mise à jour du 28 novembre 2026
+
+Le site et le dépôt ont été relus. La page `catalogue.html` devient la référence actualisée ; le PDF du 25/11 reste une version antérieure archivée. La description du Tableau simple a été clarifiée : les filtres, listes déroulantes et autres fonctions interactives ne sont inclus que si leur fonctionnement est validé dans le logiciel et la version retenus. Le prix de lancement affiché de 15 € est un repère pour un besoin simple ; le prix final, le format et les fonctions retenues sont confirmés par écrit avant réalisation. Le périmètre de correction éventuel est défini avant réalisation.
+
+Le contrôle structurel du CSV du 28/11 retrouve 43 entreprises distinctes, 17 colonnes, 43 URL sources, 30 e-mails publics, 41 téléphones publics et 18 territoires. Aucun besoin n'est marqué confirmé et aucun contact n'est marqué effectué. Une segmentation par activités publiées, avec catégories qui se chevauchent et sans inférence de besoin, est disponible dans [segmentation-prospection-nationale-28-nov-2026.md](segmentation-prospection-nationale-28-nov-2026.md). Voir le [rapport du 28 novembre](controle-projet-28-nov-2026.md).
