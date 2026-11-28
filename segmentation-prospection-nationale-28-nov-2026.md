@@ -12,10 +12,11 @@ Les catégories ci-dessous sont des **étiquettes de recherche basées uniquemen
 |---|---:|---|
 | Plomberie, chauffage, climatisation ou ventilation | 31 | Secteur d'activité mentionné sur le site ou la page officielle |
 | Maintenance industrielle ou technique | 19 | Activité de maintenance, réparation, froid ou régulation publiée |
-| Équipements sportifs, loisirs ou collectivités | 11 | Activité liée aux équipements, aux installations ou à leur entretien publiée |
+| Équipements sportifs ou loisirs (mots-clés explicites) | 3 | Activité sportive, aire de jeux ou loisirs explicitement mentionnée |
+| Collectivités ou établissements (mots-clés explicites) | 3 | Clientèle ou établissement explicitement mentionné |
 | Bâtiment, travaux ou rénovation | 14 | Activité de travaux, rénovation, électricité ou bâtiment publiée |
 
-Les catégories se recoupent ; ne pas additionner leurs effectifs.
+Les catégories se recoupent ; ne pas additionner leurs effectifs. Les mots-clés ont été resserrés pour ne pas classer automatiquement tout équipement technique comme équipement sportif.
 
 ## Répartition géographique actuelle
 
@@ -65,3 +66,8 @@ Les catégories se recoupent ; ne pas additionner leurs effectifs.
 ## Prochaine étape
 
 Requalifier individuellement un petit lot réparti entre plusieurs territoires en consultant les pages officielles et en recherchant uniquement des informations publiques sur les outils et processus réellement décrits. Si aucune information n'est publiée, conserver « inconnu » plutôt que d'inférer un besoin.
+
+
+### Vérification des mots-clés sportifs
+
+Les trois fiches dont l'activité publiée mentionne explicitement le sport, les loisirs, les aires de jeux ou des équipements sportifs sont : Occitanie Sports Loisirs (OSL), Winovatio et Le Breton - Basselot. Les trois fiches qui mentionnent explicitement une collectivité ou un établissement sont ETS Jumelle, Clean Plomberie et Occitanie Sports Loisirs (OSL). Ces étiquettes ne révèlent pas les outils internes ni un besoin de tableur.
