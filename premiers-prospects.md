@@ -1,6 +1,6 @@
 # Prospection nationale — Tableaux & Méthodes
 
-**Dossier actualisé : 27 novembre 2026. 43 entreprises recensées dans les 13 régions métropolitaines et les 5 DROM.** Base CSV : 43 entreprises distinctes dans 18 territoires, 30 e-mails professionnels publics et 41 entreprises disposant d'un téléphone public. Les vérifications individuelles sont datées dans chaque section ; les informations anciennes doivent être revalidées avant toute prise de contact. Une coordonnée publique ne confirme ni l'intérêt commercial, ni la taille de l'entreprise, ni l'adéquation réelle d'un tableur. Aucun message n'a été envoyé.
+**Dossier actualisé : 29 novembre 2026. 45 entreprises recensées dans les 13 régions métropolitaines et les 5 DROM.** Base CSV : 45 entreprises distinctes dans 18 territoires, 32 e-mails professionnels publics et 43 entreprises disposant d'un téléphone public. Les vérifications individuelles sont datées dans chaque section ; les informations anciennes doivent être revalidées avant toute prise de contact. Une coordonnée publique ne confirme ni l'intérêt commercial, ni la taille de l'entreprise, ni l'adéquation réelle d'un tableur. Aucun message n'a été envoyé.
 
 ## Entreprises recensées — activité publiée et canal professionnel documenté
 
@@ -365,3 +365,27 @@ Une entreprise supplémentaire a été ajoutée après consultation de son site 
 - La ligne est enregistrée avec « Besoin confirmé ? : Non - inconnu » et « Contact effectué ? : Non ».
 - Aucun message n'a été envoyé, aucun appel passé et aucun formulaire soumis.
 - Revalider la page officielle, le rôle de l'interlocuteur et le canal approprié avant toute éventuelle démarche.
+
+
+## Nouvelles pistes vérifiées sur les sites officiels — 29 novembre 2026
+
+Deux entreprises ont été ajoutées après consultation de leurs pages officielles. Les coordonnées sont des contacts professionnels publiés ; elles ne prouvent aucun besoin de tableur. Aucun contact n'a été effectué.
+
+| Région | Entreprise | Activité et localisation publiées | Contact professionnel public | Sources officielles | Réserve de qualification |
+|---|---|---|---|---|---|
+| Bourgogne-Franche-Comté | Doussot Service Energie | Dijon ; plomberie, chauffage, climatisation, entretien et dépannage ; interventions auprès des particuliers et professionnels | contact@doussot.fr · 03 80 65 41 55 (service devis) | [Page Contact](https://www.doussot.fr/contact) | Plusieurs numéros de service sont publiés. Le numéro indiqué est le service devis ; le rôle de l'interlocuteur et le canal adapté à une éventuelle prise de contact restent à qualifier. Aucun besoin de tableur confirmé. |
+| Bretagne | AS Équipement Sportif | Bourgbarré (Ille-et-Vilaine) ; fournisseur d'équipements sportifs et pédagogiques ; installation et maintenance post-installation ; six collaborateurs indiqués sur le site | contact@as-equipement.fr · 02 99 05 10 78 | [Page Contact](https://as-equipement.fr/contactez-nous/) · [Présentation de l'entreprise](https://as-equipement.fr/qui-sommes-nous/) | Le site décrit des clients écoles, collectivités et clubs, ainsi que des services après installation. Les outils de suivi internes et tout besoin de tableur restent inconnus. |
+
+### Vérifications et garde-fous — 29/11/2026
+
+- Les deux noms étaient absents du CSV avant ajout ; aucun doublon n'a été créé.
+- Doussot : la page Contact officielle publie contact@doussot.fr, l'adresse à Dijon et les numéros de service, dont le service devis. L'activité publiée comprend entretien et dépannage ; cela ne confirme pas un besoin de tableur.
+- AS Équipement Sportif : les pages Contact et À propos publient le contact général, le standard, l'adresse à Bourgbarré, la taille annoncée de six collaborateurs, la clientèle et les services d'installation/maintenance. Aucun besoin de tableur n'est exprimé.
+- Les deux lignes sont enregistrées avec « Besoin confirmé ? : Non - inconnu » et « Contact effectué ? : Non ».
+- Aucun e-mail n'a été envoyé, aucun appel passé et aucun formulaire soumis.
+- Revalider les coordonnées, le rôle de l'interlocuteur et le canal adapté avant toute démarche.
+
+### Pistes consultées mais non ajoutées — 29/11/2026
+
+- Sport Équipement (Périssac, Nouvelle-Aquitaine) : la page officielle de maintenance présente déjà l'application WALTER, le suivi des équipements par QR codes et un tableau de bord. Cette entreprise est conservée comme repère de marché, pas comme prospect présumé en recherche d'un tableur : [Maintenance & SAV](https://sport-equipement.fr/maintenance-sav).
+- SPORTEST (Basse-Goulaine, Pays de la Loire) : la page officielle présente des activités nationales de contrôle d'équipements sportifs, mais les mentions légales indiquent que les informations du site sont destinées à un usage personnel et non commercial. La société n'a donc pas été ajoutée à la base de prospection : [Mentions légales](https://www.sportest.fr/mentions-legales).
