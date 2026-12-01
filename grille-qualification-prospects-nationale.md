@@ -3,9 +3,10 @@
 **Périmètre :** France métropolitaine et DROM.  
 **Usage :** préparer et trier des pistes, sans transformer une hypothèse en besoin confirmé.
 
-## État de la base au 27 novembre 2026
+## État de la base au 1er décembre 2026
 
-Le fichier `suivi-prospection.csv` contient 43 entreprises distinctes dans 18 territoires (13 régions métropolitaines et 5 DROM), avec 17 colonnes, 30 e-mails professionnels publics et 41 téléphones publics. Chaque ligne possède une URL source. Aucun besoin n'est marqué comme confirmé et aucun contact n'est marqué comme effectué. Le contrôle structurel du 27 novembre confirme les 43 lignes distinctes et les 17 colonnes ; SANCYTI (Pays de la Loire) a été ajouté après vérification de son site officiel et de sa page Contact.
+Le fichier `suivi-prospection.csv` contient 46 entreprises distinctes dans 18 territoires (13 régions métropolitaines et 5 DROM), avec 17 colonnes, 33 e-mails professionnels publics et 44 entreprises avec téléphone public. Chaque ligne possède une URL source. Aucun besoin n'est marqué comme confirmé et aucun contact n'est marqué comme effectué. La dernière entreprise ajoutée est FBE ANTILLES HYDRO SUD (Ducos, Martinique), après vérification de son accueil et de sa page Contact officielles ; les activités et coordonnées publiées ne démontrent aucun besoin de tableur.
+
 
 ## Champs à qualifier avant toute démarche
 
