@@ -389,3 +389,21 @@ Deux entreprises ont été ajoutées après consultation de leurs pages officiel
 
 - Sport Équipement (Périssac, Nouvelle-Aquitaine) : la page officielle de maintenance présente déjà l'application WALTER, le suivi des équipements par QR codes et un tableau de bord. Cette entreprise est conservée comme repère de marché, pas comme prospect présumé en recherche d'un tableur : [Maintenance & SAV](https://sport-equipement.fr/maintenance-sav).
 - SPORTEST (Basse-Goulaine, Pays de la Loire) : la page officielle présente des activités nationales de contrôle d'équipements sportifs, mais les mentions légales indiquent que les informations du site sont destinées à un usage personnel et non commercial. La société n'a donc pas été ajoutée à la base de prospection : [Mentions légales](https://www.sportest.fr/mentions-legales).
+
+
+## Nouvelle piste vérifiée sur le site officiel — 1er décembre 2026
+
+Une entreprise supplémentaire a été ajoutée après consultation de son accueil et de sa page Contact officielles. Les coordonnées sont des contacts professionnels publiés ; elles ne prouvent aucun besoin de tableur. Aucun contact n'a été effectué.
+
+| Région | Entreprise | Activité et localisation publiées | Coordonnées professionnelles publiées | Sources officielles | Réserve de qualification |
+|---|---|---|---|---|---|
+| Martinique (DROM) | FBE ANTILLES HYDRO SUD | Ducos ; construction, rénovation et dépannage de piscines ; vente d'équipements et accessoires ; le site indique que l'équipe construit et entretient des piscines toute l'année et accueille particuliers et professionnels | fbepiscine972@gmail.com · 05 96 42 32 88 | [Accueil officiel](https://www.fbe-antilles.fr/) · [Page Contact](https://www.fbe-antilles.fr/contact) | L'e-mail figure sur l'accueil et la page Contact ; le téléphone figure sur l'accueil. Les activités publiées ne démontrent aucun besoin de tableur ; taille, organisation et outils internes inconnus. |
+
+### Vérifications et garde-fous — 01/12/2026
+
+- Le nom était absent du CSV avant ajout ; aucun doublon n'a été créé.
+- L'accueil officiel publie l'e-mail, le téléphone, l'adresse à Ducos et les horaires.
+- La page Contact officielle publie l'e-mail et l'adresse ; elle décrit les services liés aux piscines et aux équipements.
+- La ligne est enregistrée avec « Besoin confirmé ? : Non - inconnu » et « Contact effectué ? : Non ».
+- Aucun message n'a été envoyé, aucun appel passé et aucun formulaire soumis.
+- Revalider la page officielle, le rôle de l'interlocuteur et le canal approprié avant toute éventuelle démarche.
