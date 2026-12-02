@@ -1,6 +1,6 @@
 # Prospection nationale — Tableaux & Méthodes
 
-**Dossier actualisé : 29 novembre 2026. 45 entreprises recensées dans les 13 régions métropolitaines et les 5 DROM.** Base CSV : 45 entreprises distinctes dans 18 territoires, 32 e-mails professionnels publics et 43 entreprises disposant d'un téléphone public. Les vérifications individuelles sont datées dans chaque section ; les informations anciennes doivent être revalidées avant toute prise de contact. Une coordonnée publique ne confirme ni l'intérêt commercial, ni la taille de l'entreprise, ni l'adéquation réelle d'un tableur. Aucun message n'a été envoyé.
+**Dossier actualisé : 2 décembre 2026. 47 entreprises recensées dans les 13 régions métropolitaines et les 5 DROM.** Base CSV : 47 entreprises distinctes dans 18 territoires, 34 e-mails professionnels publics et 45 entreprises disposant d'un téléphone public. Une piste supplémentaire, SITE EQUIP, est conservée en priorité basse : les coordonnées générales sont publiées, mais l'adresse postale diffère entre la page Contact et les mentions légales ; le site mentionne aussi un lien E-link espace client sans décrire précisément l'outil. Les vérifications individuelles sont datées dans chaque section ; les informations anciennes doivent être revalidées avant toute prise de contact. Une coordonnée publique ne confirme ni l'intérêt commercial, ni la taille de l'entreprise, ni l'adéquation réelle d'un tableur. Aucun message n'a été envoyé.
 
 ## Entreprises recensées — activité publiée et canal professionnel documenté
 
@@ -407,3 +407,20 @@ Une entreprise supplémentaire a été ajoutée après consultation de son accue
 - La ligne est enregistrée avec « Besoin confirmé ? : Non - inconnu » et « Contact effectué ? : Non ».
 - Aucun message n'a été envoyé, aucun appel passé et aucun formulaire soumis.
 - Revalider la page officielle, le rôle de l'interlocuteur et le canal approprié avant toute éventuelle démarche.
+
+
+## Piste secondaire ajoutée — 2 décembre 2026
+
+| Région | Entreprise | Activité et localisation vérifiées | Contact professionnel public | Réserve / priorité |
+|---|---|---|---|---|
+| Île-de-France / Centre-Val de Loire | SITE EQUIP | Conception et installation d'aires de jeux et d'équipements sportifs ; entretien, maintenance et contrôles. Le site indique des interventions en Île-de-France et Centre-Val de Loire. Contact à Saint-Soupplets (77). | info@siteequip.fr · 01 88 60 10 42 | Basse : les mentions légales indiquent « 11 route de Marcilly » tandis que la page Contact indique « 13 route de Marcilly ». Le site comporte un lien « E-link espace client », mais la page consultée n'en décrit pas les fonctions. Ne pas en déduire un besoin ni l'existence d'un outil précis ; revalider l'adresse et le canal avant toute démarche. |
+
+### Sources officielles SITE EQUIP
+
+- Accueil et activités : https://www.siteequip.fr/
+- Contact : https://www.siteequip.fr/contact/
+- Mentions légales et coordonnées générales : https://www.siteequip.fr/mentions-legales/
+- Entretien et maintenance : https://www.siteequip.fr/entretien-et-maintenance/
+- Page « E-link espace client » (contenu descriptif non relevé) : https://www.siteequip.fr/e-link-espace-client/
+
+Les mentions légales publient l'e-mail général **info@siteequip.fr** et le téléphone **01 88 60 10 42**. La page Contact affiche une adresse postale différente de celle des mentions légales : cette divergence est conservée explicitement. Les coordonnées et pages consultées datent de 2021 pour certaines d'entre elles et doivent être revalidées avant toute démarche. Aucun besoin de tableur n'est confirmé ; aucun contact effectué.
