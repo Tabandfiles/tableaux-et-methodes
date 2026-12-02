@@ -6,7 +6,15 @@ Création à distance de tableaux de suivi sur mesure pour artisans, petites ent
 - **Contact :** tabsandmethod@gmail.com
 - **Dépôt :** https://github.com/Tabandfiles/tableaux-et-methodes
 
-## État du projet au 1er décembre 2026
+## État du projet au 2 décembre 2026
+
+Le 02/12/2026, les deux fichiers ODS du Tableau simple v1.1.1 (démonstration et vierge) ont été testés dans l'interface graphique de LibreOffice Calc 25.2.3.2, sur des copies temporaires non sauvegardées dans le pack source. Les listes Priorité et Statut s'ouvrent et permettent de choisir une valeur ; une valeur de statut invalide déclenche l'alerte STOP et est refusée ; le filtre de Priorité sur « Urgente » ne laisse visible que DEM-004 ; un copier-coller de F5 vers K5 copie la valeur et la validation, puis l'annulation restaure K5. La version vierge a également été testée : liste Priorité accessible et saisie de statut invalide refusée. Le tri, les filtres par autres colonnes, le collage de plages, Excel, l'impression physique et le test utilisateur extérieur restent à valider. Cette recette technique assistée n'est pas un test utilisateur indépendant. Voir le [rapport interactif du 2 décembre](controle-tableau-simple-02-dec-2026.md).
+
+Le 02/12/2026, la base nationale contient 47 entreprises distinctes dans 18 territoires, 34 e-mails professionnels publics et 45 téléphones publics. SITE EQUIP (Saint-Soupplets, activité publiée en Île-de-France et Centre-Val de Loire) a été ajouté en piste secondaire depuis ses pages officielles. L'adresse diffère entre la page Contact et les mentions légales ; le site affiche aussi un lien E-link espace client dont les fonctions ne sont pas décrites. Priorité basse, besoin inconnu, aucun contact effectué. Voir le [dossier national](premiers-prospects.md) et le [contrôle du projet du 2 décembre](controle-projet-02-dec-2026.md).
+
+Le site public a été revérifié. Une précision a été ajoutée à côté de l'aperçu PDF pour rappeler qu'il s'agit d'un document fictif de présentation et que le classeur ODS correspondant n'est pas disponible à la livraison avant la fin de la validation interactive. Le sitemap de la page d'accueil a été actualisé. Le pack ODS v1.1.1 du 1er décembre reste local et non publié.
+
+## Historique au 1er décembre 2026
 
 Le 01/12/2026, le Tableau simple v1.1.1 a reçu un correctif local de mise en page sur une copie de la version vierge : les 50 lignes de saisie ont été ramenées à environ 6,5 mm pour utiliser la largeur utile du paysage sans réduction excessive. Les 100 validations de liste et leurs alertes STOP sont conservées ; les PDF font 2 pages pour la démonstration et 3 pages pour la version vierge (1 guide + 2 pages de tableau). Les tests interactifs au clic, le test extérieur, Excel et l'impression physique restent non validés. Le pack est local et non publié. Voir le [contrôle technique du 1er décembre](controle-tableau-simple-01-dec-2026.md).
 
