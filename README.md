@@ -6,6 +6,10 @@ Création à distance de tableaux de suivi sur mesure pour artisans, petites ent
 - **Contact :** tabsandmethod@gmail.com
 - **Dépôt :** https://github.com/Tabandfiles/tableaux-et-methodes
 
+## État du projet au 3 décembre 2026
+
+Mise à jour du 03/12/2026 : les premiers essais interactifs décrits ci-dessous ont réussi, mais la recette complète reste inachevée. Le site et le catalogue HTML ont été actualisés pour refléter précisément cet état. Voir le [contrôle du projet du 3 décembre](controle-projet-03-dec-2026.md).
+
 ## État du projet au 2 décembre 2026
 
 Le 02/12/2026, les deux fichiers ODS du Tableau simple v1.1.1 (démonstration et vierge) ont été testés dans l'interface graphique de LibreOffice Calc 25.2.3.2, sur des copies temporaires non sauvegardées dans le pack source. Les listes Priorité et Statut s'ouvrent et permettent de choisir une valeur ; une valeur de statut invalide déclenche l'alerte STOP et est refusée ; le filtre de Priorité sur « Urgente » ne laisse visible que DEM-004 ; un copier-coller de F5 vers K5 copie la valeur et la validation, puis l'annulation restaure K5. La version vierge a également été testée : liste Priorité accessible et saisie de statut invalide refusée. Le tri, les filtres par autres colonnes, le collage de plages, Excel, l'impression physique et le test utilisateur extérieur restent à valider. Cette recette technique assistée n'est pas un test utilisateur indépendant. Voir le [rapport interactif du 2 décembre](controle-tableau-simple-02-dec-2026.md).
