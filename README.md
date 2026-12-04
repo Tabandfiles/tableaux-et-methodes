@@ -6,7 +6,7 @@ Création à distance de tableaux de suivi sur mesure pour artisans, petites ent
 - **Contact :** tabsandmethod@gmail.com
 - **Dépôt :** https://github.com/Tabandfiles/tableaux-et-methodes
 
-## État du projet au 3 décembre 2026
+## État du projet au 4 décembre 2026\n\nLe 04/12/2026, le dernier contrôle du dépôt confirme 47 entreprises distinctes dans le CSV national (18 territoires, 17 champs par ligne). Aucun nouveau prospect n'a été ajouté lors de cette session : la priorité a été donnée à la formalisation des essais restants du Tableau simple. Le protocole R01 à R13 couvre tri, filtres, collages, dates, doublons, dernière ligne, test extérieur, Excel et impression physique. Il est publié dans [recette restante — Tableau simple](recette-restante-tableau-simple-04-dec-2026.md). Le site public a été consulté le 04/12/2026 ; à cette vérification, son catalogue affichait encore la date du 03/12/2026, une mise à jour éditoriale est donc en cours.\n\n## État du projet au 3 décembre 2026
 
 Mise à jour du 03/12/2026 : les premiers essais interactifs décrits ci-dessous ont réussi, mais la recette complète reste inachevée. Le site et le catalogue HTML ont été actualisés pour refléter précisément cet état. Voir le [contrôle du projet du 3 décembre](controle-projet-03-dec-2026.md).
 
