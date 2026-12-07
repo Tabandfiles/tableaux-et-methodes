@@ -9,7 +9,7 @@ Création à distance de tableaux de suivi sur mesure pour artisans, petites ent
 
 ## État du projet au 7 décembre 2026
 
-Le 07/12/2026, le catalogue HTML du dépôt a été relu : il affiche encore une date de référence au 06/12/2026. La recette interactive documentée le 02/12/2026 couvre les listes Priorité/Statut, le refus d'une valeur invalide, le filtre Priorité=Urgente et la copie d'une validation ; ces essais ont réussi dans LibreOffice Calc 25.2.3.2. Les essais de tri, filtres secondaires, collage de plages, dates, doublons, dernière ligne, test indépendant, Excel et impression physique restent à effectuer. Aucun ODS n'est déclaré prêt à la livraison.
+Le 07/12/2026, le catalogue HTML du dépôt a été relu puis mis à jour : ses mentions de date portent désormais le 07/12/2026. La recette interactive documentée le 02/12/2026 couvre les listes Priorité/Statut, le refus d'une valeur invalide, le filtre Priorité=Urgente et la copie d'une validation ; ces essais ont réussi dans LibreOffice Calc 25.2.3.2. Les essais de tri, filtres secondaires, collage de plages, dates, doublons, dernière ligne, test indépendant, Excel et impression physique restent à effectuer. Aucun ODS n'est déclaré prêt à la livraison.
 
 Contrôle de cohérence effectué le 07/12/2026 : le CSV national relu contient 47 lignes d'entreprises et 17 champs par ligne selon la structure actuelle du fichier ; les dernières dates documentées de collecte sont fin novembre/début décembre. Ce contrôle structurel ne revalide pas individuellement les coordonnées ni ne confirme un besoin commercial. Aucun contact n'a été effectué.
 
