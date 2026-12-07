@@ -3,10 +3,19 @@
 Création à distance de tableaux de suivi sur mesure pour artisans, petites entreprises, associations et équipes de maintenance, partout en France. Les modèles sont conçus en priorité pour LibreOffice Calc.
 
 - **Site public :** https://tabandfiles.github.io/tableaux-et-methodes/
+- **Catalogue de référence :** https://tabandfiles.github.io/tableaux-et-methodes/catalogue.html
 - **Contact :** tabsandmethod@gmail.com
 - **Dépôt :** https://github.com/Tabandfiles/tableaux-et-methodes
 
-## État du projet au 4 décembre 2026\n\nLe 04/12/2026, le dernier contrôle du dépôt confirme 47 entreprises distinctes dans le CSV national (18 territoires, 17 champs par ligne). Aucun nouveau prospect n'a été ajouté lors de cette session : la priorité a été donnée à la formalisation des essais restants du Tableau simple. Le protocole R01 à R13 couvre tri, filtres, collages, dates, doublons, dernière ligne, test extérieur, Excel et impression physique. Il est publié dans [recette restante — Tableau simple](recette-restante-tableau-simple-04-dec-2026.md). Le site public a été consulté le 04/12/2026 ; à cette vérification, son catalogue affichait encore la date du 03/12/2026, une mise à jour éditoriale est donc en cours.\n\n## État du projet au 3 décembre 2026
+## État du projet au 7 décembre 2026
+
+Le 07/12/2026, le catalogue HTML du dépôt a été relu : il affiche encore une date de référence au 06/12/2026. La recette interactive documentée le 02/12/2026 couvre les listes Priorité/Statut, le refus d'une valeur invalide, le filtre Priorité=Urgente et la copie d'une validation ; ces essais ont réussi dans LibreOffice Calc 25.2.3.2. Les essais de tri, filtres secondaires, collage de plages, dates, doublons, dernière ligne, test indépendant, Excel et impression physique restent à effectuer. Aucun ODS n'est déclaré prêt à la livraison.
+
+Contrôle de cohérence effectué le 07/12/2026 : le CSV national relu contient 47 lignes d'entreprises et 17 champs par ligne selon la structure actuelle du fichier ; les dernières dates documentées de collecte sont fin novembre/début décembre. Ce contrôle structurel ne revalide pas individuellement les coordonnées ni ne confirme un besoin commercial. Aucun contact n'a été effectué.
+
+Le dernier contrôle de déploiement connu dans l'historique de travail n'avait pas confirmé une publication Pages à jour. La disponibilité du site public doit être vérifiée séparément avant d'affirmer que les modifications du dépôt sont en ligne.
+
+## État du projet au 3 décembre 2026
 
 Mise à jour du 03/12/2026 : les premiers essais interactifs décrits ci-dessous ont réussi, mais la recette complète reste inachevée. Le site et le catalogue HTML ont été actualisés pour refléter précisément cet état. Voir le [contrôle du projet du 3 décembre](controle-projet-03-dec-2026.md).
 
