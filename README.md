@@ -1,5 +1,13 @@
 # Tableaux & Méthodes
 
+## Contrôle du 8 décembre 2026
+
+Le 08/12/2026, le dépôt a été contrôlé sur la branche `main`. Le dernier déploiement Pages connu avant cette mise à jour est le workflow dynamique n°263, associé au commit `86b120767ccb0989bc39a5ef73f6de64dac3f9de`, terminé avec succès le 07/12/2026 à 18:08 UTC. Le catalogue public a été ouvert dans un navigateur le 08/12/2026 : il charge sans erreur, mais affiche encore la date du 7 décembre 2026. Ses prix visibles sont 15 €, 20 €, 25 €, 25 €, dès 40 € et sur devis. Le Tableau simple reste en cadrage uniquement ; les prototypes ne sont pas annoncés comme disponibles à la livraison.
+
+Le fichier `catalogue.html` du dépôt a été redaté au 08/12/2026. Cette modification vient d'être enregistrée sur `main` ; son nouveau déploiement et sa visibilité publique restent à vérifier. Le catalogue PDF du 25/11/2026 demeure une archive antérieure et ne doit pas être présenté comme la référence actuelle.
+
+Le dernier état de prospection précédemment contrôlé reste 47 entreprises dans 18 territoires. Ce chiffre n'a pas été recalculé pendant le contrôle du 08/12/2026 ; les coordonnées ne sont donc pas déclarées revalidées aujourd'hui. Aucun nouveau prospect n'a été ajouté, aucun besoin n'est confirmé et aucun contact n'a été effectué.
+
 Création à distance de tableaux de suivi sur mesure pour artisans, petites entreprises, associations et équipes de maintenance, partout en France. Les modèles sont conçus en priorité pour LibreOffice Calc.
 
 - **Site public :** https://tabandfiles.github.io/tableaux-et-methodes/
