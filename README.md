@@ -1,19 +1,18 @@
 # Tableaux & Méthodes
 
-## Contrôle du 8 décembre 2026
+## Contrôle du 9 décembre 2026
 
-Le 08/12/2026, le dépôt a été contrôlé sur la branche `main`. Le dernier déploiement Pages connu avant cette mise à jour est le workflow dynamique n°263, associé au commit `86b120767ccb0989bc39a5ef73f6de64dac3f9de`, terminé avec succès le 07/12/2026 à 18:08 UTC. Le catalogue public a été ouvert dans un navigateur le 08/12/2026 : il charge sans erreur, mais affiche encore la date du 7 décembre 2026. Ses prix visibles sont 15 €, 20 €, 25 €, 25 €, dès 40 € et sur devis. Le Tableau simple reste en cadrage uniquement ; les prototypes ne sont pas annoncés comme disponibles à la livraison.
+Le contrôle du 09/12/2026 confirme que le dépôt contient un catalogue HTML daté du 08/12/2026 avant cette mise à jour. La nouvelle version du catalogue vient d'être enregistrée sur `main`, datée du 09/12/2026. La publication GitHub Pages de ce nouveau commit n'est pas encore confirmée : les recherches de workflows déclenchés par `push` pour les commits contrôlés n'ont retourné aucune exécution. Le site public n'a pas pu être relu de manière indépendante pendant cette session (accès navigateur et résolution réseau indisponibles dans l'environnement). Ne pas affirmer que le site est à jour avant contrôle HTTP/public.
 
-Le fichier `catalogue.html` du dépôt a été redaté au 08/12/2026. Cette modification vient d'être enregistrée sur `main` ; son nouveau déploiement et sa visibilité publique restent à vérifier. Le catalogue PDF du 25/11/2026 demeure une archive antérieure et ne doit pas être présenté comme la référence actuelle.
+Le dernier commit retrouvé dans l'historique accessible du dépôt avant cette session était `1fc54ce597a8511a58bad2718ae435b08926ae10` (contrôle du 08/12/2026). Les anciennes références à des commits ou déploiements plus récents ne sont pas confirmées par cet historique et ne sont pas reprises comme faits.
 
-Le dernier état de prospection précédemment contrôlé reste 47 entreprises dans 18 territoires. Ce chiffre n'a pas été recalculé pendant le contrôle du 08/12/2026 ; les coordonnées ne sont donc pas déclarées revalidées aujourd'hui. Aucun nouveau prospect n'a été ajouté, aucun besoin n'est confirmé et aucun contact n'a été effectué.
+La base nationale a été relue dans le CSV : sa structure comporte 17 champs par ligne et les entrées visibles incluent des coordonnées professionnelles sourcées. Le comptage exact des entreprises et des coordonnées n'est pas certifié dans ce contrôle ; les coordonnées ne sont pas déclarées revalidées au 09/12/2026. Aucun nouveau prospect n'a été ajouté, aucun besoin n'est confirmé et aucun contact n'a été effectué.
 
-Création à distance de tableaux de suivi sur mesure pour artisans, petites entreprises, associations et équipes de maintenance, partout en France. Les modèles sont conçus en priorité pour LibreOffice Calc.
+Le Tableau simple reste en cadrage uniquement. Les essais interactifs documentés le 02/12/2026 ont réussi pour les listes Priorité/Statut, le refus d'une valeur invalide, le filtre Priorité=Urgente et la copie d'une validation. Les essais R01 à R13 du protocole restent à consigner selon leur résultat réel. Aucun ODS n'est déclaré prêt à livrer.
 
-- **Site public :** https://tabandfiles.github.io/tableaux-et-methodes/
-- **Catalogue de référence :** https://tabandfiles.github.io/tableaux-et-methodes/catalogue.html
-- **Contact :** tabsandmethod@gmail.com
-- **Dépôt :** https://github.com/Tabandfiles/tableaux-et-methodes
+- Site public : https://tabandfiles.github.io/tableaux-et-methodes/
+- Catalogue : https://tabandfiles.github.io/tableaux-et-methodes/catalogue.html
+- Dépôt : https://github.com/Tabandfiles/tableaux-et-methodes
 
 ## État du projet au 7 décembre 2026
 
