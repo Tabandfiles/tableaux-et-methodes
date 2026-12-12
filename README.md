@@ -1,3 +1,17 @@
+## Contrôle du 12 décembre 2026
+
+Le dernier commit retrouvé avant ce contrôle est `dbb727d1c62f5540bc2d644f3fa0d64329014678`. Le catalogue du dépôt était daté du 11/12/2026 ; il est actualisé au 12/12/2026 dans cette session. Le résumé du 09/12/2026 ci-dessous est conservé comme historique et ne doit pas être interprété comme l'état courant.
+
+Le site public n'a pas pu être relu : la résolution DNS de `tabandfiles.github.io` a échoué dans l'environnement. Aucun workflow `push` n'a été retourné pour le commit contrôlé. Les chemins `.github/workflows/pages.yml`, `.github/workflows/publish.yml` et `.nojekyll` sont absents. Ces constats ne prouvent pas que Pages est désactivé : le mode de publication peut être une branche configurée dans les paramètres du dépôt.
+
+Une fiche de cadrage réutilisable a été ajoutée : `fiche-cadrage-tableur.md`. Elle aide à définir objectifs, données, règles, restitutions, environnement, volumes et critères d'acceptation avant estimation.
+
+La recette du Tableau simple demeure incomplète : seuls les essais interactifs documentés le 02/12/2026 (listes, refus de saisie invalide, filtre Priorité et copie d'une validation) sont acquis. Aucun ODS n'est déclaré prêt à livrer. Le CSV national contient des pistes sourcées, mais les coordonnées ne sont pas revalidées individuellement le 12/12/2026 et aucun besoin n'est confirmé par la seule activité publiée.
+
+Voir [le contrôle détaillé du 12 décembre](controle-projet-12-dec-2026.md).
+
+---
+
 # Tableaux & Méthodes
 
 ## Contrôle du 9 décembre 2026
