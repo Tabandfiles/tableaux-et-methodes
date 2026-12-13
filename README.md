@@ -1,3 +1,13 @@
+## Point de contrôle — 13 décembre 2026
+
+Le catalogue HTML du dépôt a été relu et sa date de référence actualisée au 13/12/2026. Une méthode réutilisable de contrôle des coordonnées professionnelles a été ajoutée dans [controle-coordonnees-prospection-nationale.md](controle-coordonnees-prospection-nationale.md). Cette méthode impose de conserver les URL officielles, la date de vérification, les éventuelles contradictions et le statut « Non - inconnu » tant qu'aucune demande explicite n'est établie.
+
+Le site public et sa version actuellement servie n'ont pas pu être vérifiés pendant ce contrôle : l'accès direct à GitHub Pages a échoué dans l'outil de consultation. Ne pas déduire de la modification de la branche `main` que le catalogue est déjà publié. Le dépôt ne doit pas être considéré comme déployé avant vérification publique.
+
+La recette du Tableau simple demeure incomplète. Les seuls essais interactifs acquis restent ceux documentés le 02/12/2026 : listes Priorité/Statut, refus d'une valeur invalide, filtre Priorité et copie d'une validation dans LibreOffice Calc 25.2.3.2. Aucun ODS n'est déclaré prêt à livrer. La base de prospection n'est pas revalidée individuellement par la seule création du guide de contrôle ; aucun besoin n'est confirmé et aucun contact n'a été effectué.
+
+---
+
 ## Contrôle du 12 décembre 2026
 
 Le dernier commit retrouvé avant ce contrôle est `dbb727d1c62f5540bc2d644f3fa0d64329014678`. Le catalogue du dépôt était daté du 11/12/2026 ; il est actualisé au 12/12/2026 dans cette session. Le résumé du 09/12/2026 ci-dessous est conservé comme historique et ne doit pas être interprété comme l'état courant.
