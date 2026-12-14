@@ -1,0 +1,4 @@
+Référence;Désignation;Catégorie;Unité;Stock initial;Entrées;Sorties;Stock théorique;Seuil d'alerte;Alerte;Emplacement;Fournisseur;Dernière mise à jour;Commentaire
+ART-001;Exemple fictif — consommable A;Consommables;pièce;12;0;0;;; ;Armoire A;;;
+ART-002;Exemple fictif — consommable B;Consommables;boîte;8;0;0;;; ;Réserve;;;
+ART-003;Exemple fictif — pièce C;Pièces;unité;3;0;0;;; ;Atelier;;;
