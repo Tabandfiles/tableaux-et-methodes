@@ -1,3 +1,13 @@
+## Point de contrôle — 14 décembre 2026
+
+Le catalogue du dépôt a été actualisé au 14/12/2026. Le contrôle public du 14/12/2026 a retrouvé le site accessible, mais le catalogue servi affiche encore le 13/12/2026 : le dépôt et Pages sont donc désynchronisés. Le dernier commit de cette session n'a retourné aucune exécution GitHub Actions déclenchée par `push`. Le dépôt est public, la branche par défaut est `main` et les permissions de l'intégration permettent les écritures ; en revanche, la lecture de la configuration Pages n'a pas été possible avec les endpoints disponibles. Ne pas modifier le mode de publication à l'aveugle.
+
+Un support de démarrage CSV pour le suivi de stock a été ajouté dans `modeles/stock-demarrage.csv`, avec son guide `modeles/LISEZ-MOI-stock.md`. Il s'agit d'une base tabulaire de départ avec trois lignes fictives : aucune formule, validation, alerte ou automatisation n'est préinstallée. Ce support n'est pas un produit prêt à livrer.
+
+La recette du Tableau simple demeure incomplète. Les seuls essais interactifs acquis restent ceux du 02/12/2026 dans LibreOffice Calc 25.2.3.2. La base de prospection contient des pistes antérieures sourcées, mais les coordonnées ne sont pas revalidées individuellement lors de ce contrôle ; aucun besoin n'est confirmé et aucun contact n'a été effectué.
+
+---
+
 ## Point de contrôle — 13 décembre 2026
 
 Le catalogue HTML du dépôt a été relu et sa date de référence actualisée au 13/12/2026. Une méthode réutilisable de contrôle des coordonnées professionnelles a été ajoutée dans [controle-coordonnees-prospection-nationale.md](controle-coordonnees-prospection-nationale.md). Cette méthode impose de conserver les URL officielles, la date de vérification, les éventuelles contradictions et le statut « Non - inconnu » tant qu'aucune demande explicite n'est établie.
