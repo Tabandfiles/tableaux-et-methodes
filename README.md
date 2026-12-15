@@ -1,3 +1,12 @@
+## Point de contrôle — 15 décembre 2026
+
+Le site public a été relu le 15/12/2026 : l'accueil et le catalogue répondent. Le catalogue public et celui de la branche `main` affichent tous deux la version du 14/12/2026 ; aucun décalage n'a été constaté lors de ce contrôle. Cette observation ne permet pas de confirmer le mécanisme de déploiement ni d'attribuer une exécution GitHub Actions au dernier commit.
+
+Le support `modeles/stock-demarrage.csv` a été amélioré avec deux calculs par ligne sur les trois exemples fictifs : stock théorique (stock initial + entrées - sorties) et alerte au seuil. Le guide associé décrit les limites et cinq scénarios de recette à effectuer. Les scénarios n'ont pas été exécutés dans LibreOffice Calc pendant ce contrôle ; le CSV ne constitue donc pas un produit validé. Il n'inclut pas de journal historisé des mouvements, de contrôles de saisie ni de mise en forme conditionnelle.
+
+La base de prospection n'a pas été modifiée ni revalidée individuellement le 15/12/2026. Aucun besoin commercial n'est confirmé et aucun contact n'a été effectué.
+
+---
 ## Point de contrôle — 14 décembre 2026
 
 Le catalogue du dépôt a été actualisé au 14/12/2026. Le contrôle public du 14/12/2026 a retrouvé le site accessible, mais le catalogue servi affiche encore le 13/12/2026 : le dépôt et Pages sont donc désynchronisés. Le dernier commit de cette session n'a retourné aucune exécution GitHub Actions déclenchée par `push`. Le dépôt est public, la branche par défaut est `main` et les permissions de l'intégration permettent les écritures ; en revanche, la lecture de la configuration Pages n'a pas été possible avec les endpoints disponibles. Ne pas modifier le mode de publication à l'aveugle.
