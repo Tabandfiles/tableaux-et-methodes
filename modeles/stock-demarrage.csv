@@ -1,4 +1,4 @@
 Référence;Désignation;Catégorie;Unité;Stock initial;Entrées;Sorties;Stock théorique;Seuil d'alerte;Alerte;Emplacement;Fournisseur;Dernière mise à jour;Commentaire
-ART-001;Exemple fictif — consommable A;Consommables;pièce;12;0;0;;; ;Armoire A;;;
-ART-002;Exemple fictif — consommable B;Consommables;boîte;8;0;0;;; ;Réserve;;;
-ART-003;Exemple fictif — pièce C;Pièces;unité;3;0;0;;; ;Atelier;;;
+ART-001;Exemple fictif — consommable A;Consommables;pièce;12;0;0;=E2+F2-G2;5;=IF(H2<=I2;"A COMMANDER";"OK");Armoire A;;;Exemple fictif
+ART-002;Exemple fictif — consommable B;Consommables;boîte;8;0;0;=E3+F3-G3;3;=IF(H3<=I3;"A COMMANDER";"OK");Réserve;;;Exemple fictif
+ART-003;Exemple fictif — pièce C;Pièces;unité;3;0;0;=E4+F4-G4;2;=IF(H4<=I4;"A COMMANDER";"OK");Atelier;;;Exemple fictif
