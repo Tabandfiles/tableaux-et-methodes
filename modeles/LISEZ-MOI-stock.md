@@ -1,30 +1,40 @@
-# Démarrage — suivi de stock (CSV pour LibreOffice Calc)
+# Suivi de stock — modèle de démonstration v0.1
 
-**Statut :** modèle de démonstration avec formules de base dans les trois lignes fictives. Ce n'est pas encore un suivi de mouvements historisé, ni un produit commercial certifié.
+**Statut au 16/12/2026 :** un classeur ODS de démonstration a été généré avec trois onglets (Articles, Mouvements, Lisez-moi), puis ouvert et reconverti avec LibreOffice en mode sans interface pour vérifier les calculs et la conservation des validations. Il ne constitue pas encore un produit commercial certifié.
 
-## Importation
-1. Ouvrir le CSV dans LibreOffice Calc.
-2. Choisir le séparateur **point-virgule** et l'encodage UTF-8.
-3. Vérifier que les colonnes sont séparées correctement et que les formules sont interprétées comme des formules.
-4. Remplacer les trois lignes explicitement fictives par vos références.
+## Structure
+- **Articles** : une ligne par référence, stock initial, cumuls calculés, stock théorique, seuil et alerte.
+- **Mouvements** : journal daté avec référence, type Entrée/Sortie, quantité positive, motif, auteur et commentaire.
+- **Lisez-moi** : mode d'emploi, limites et scénarios.
+- Capacité préparée : 500 lignes d'articles et 1 000 lignes de mouvements.
 
-## Calculs présents
-- **Stock théorique** : calcul par ligne Stock initial + Entrées - Sorties.
-- **Alerte** : affiche « A COMMANDER » lorsque le stock théorique est inférieur ou égal au seuil, sinon « OK ».
+## Contrôles automatisés réellement effectués
+Le fichier ODS a été ouvert puis converti par LibreOffice Calc en XLSX pour relire les valeurs calculées :
+- ART-001 : 12 initiaux + 5 entrées - 9 sorties = **8**, alerte **OK** (seuil 5).
+- ART-002 : 8 initiaux + 0 entrée - 6 sorties = **2**, alerte **À COMMANDER** (seuil 3).
+- ART-003 : 3 initiaux + 0 entrée - 0 sortie = **3**, alerte **OK** (seuil 2).
+- Une ligne article vide reste vide : pas d'alerte parasite.
+- Les formules ont été conservées après conversion.
+- Les validations de données ont été retrouvées sur Articles (1 règle) et Mouvements (3 règles) ; une règle de mise en forme conditionnelle a été retrouvée sur Articles.
 
-Les formules sont présentes sur les trois lignes d'exemple. Après ajout d'une ligne, recopier les formules des colonnes H et J puis vérifier les références de cellules.
+Ces contrôles ne remplacent pas un test manuel dans l'interface graphique ni un test utilisateur indépendant.
 
-## Limites fonctionnelles
-- Les entrées et sorties sont des cumuls saisis directement sur la fiche article : aucun journal horodaté des mouvements n'est inclus.
-- Pas de contrôle automatique des références en double, des unités, des valeurs négatives ou des saisies incohérentes.
-- Pas de listes déroulantes, de mise en forme conditionnelle ni de tableau de bord.
-- Les formules et l'import CSV doivent être vérifiés dans la version de Calc réellement utilisée avant diffusion.
+## Limites
+- Le stock négatif est calculé mais pas bloqué automatiquement.
+- Pas de contrôle de doublons sur les références.
+- Pas de journal d'audit, de gestion multi-utilisateur ou de valorisation financière.
+- Les listes de validation, filtres et règles doivent être vérifiés manuellement après saisie réelle.
+- Compatibilité Microsoft Excel non certifiée.
+- Les données d'exemple sont fictives.
 
-## Scénarios de recette à effectuer
-1. Stock initial 12, entrées 0, sorties 0 : stock attendu 12, alerte OK si seuil 5.
-2. Ajouter 2 entrées et 9 sorties : stock attendu 5, alerte A COMMANDER si seuil 5.
-3. Saisir une sortie supérieure au stock : observer le stock négatif et décider de la règle métier (aucun blocage automatique n'est installé).
-4. Modifier le seuil : vérifier que l'alerte se recalcule.
-5. Enregistrer en ODS, fermer et rouvrir : vérifier que les formules sont conservées.
+## Recette manuelle restante
+1. Ouvrir le fichier ODS dans l'interface graphique de Calc.
+2. Ajouter un article puis un mouvement Entrée et vérifier le cumul.
+3. Ajouter un mouvement Sortie et vérifier le stock et l'alerte.
+4. Essayer une quantité nulle, négative et une référence absente.
+5. Essayer une sortie supérieure au stock et vérifier que le stock négatif est signalé.
+6. Modifier le seuil et vérifier l'alerte.
+7. Filtrer les alertes, enregistrer, fermer et rouvrir le fichier.
+8. Faire tester le classeur sur un poste indépendant.
 
-**Avertissement :** ces scénarios sont des cas de test proposés, pas des essais déjà exécutés. Ce support n'est pas un produit commercial prêt à livrer.
+**Règle de publication :** ne pas présenter ce modèle comme prêt à livrer avant réussite de la recette manuelle et d'un test indépendant.
