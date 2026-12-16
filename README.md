@@ -1,3 +1,13 @@
+## Point de contrôle — 16 décembre 2026
+
+Le dépôt a été relu le 16/12/2026. Le dernier commit retrouvé avant les modifications de cette session est 618619320d91c5f14acd81eba69124ab228d2490. Le catalogue du dépôt a été daté du 16/12/2026. Les pages GitHub Pages n'ont pas pu être ouvertes par l'outil de consultation pendant ce contrôle ; la publication de cette version n'est donc pas confirmée. Aucune exécution GitHub Actions déclenchée par push n'a été retournée pour le commit de référence.
+
+Un classeur ODS de démonstration pour le suivi de stock a été créé et contrôlé par conversion avec LibreOffice Calc en mode headless. Les calculs sur les trois lignes fictives donnent respectivement 8 / OK, 2 / À COMMANDER et 3 / OK ; une ligne article vide reste vide. Les formules, validations de données et une règle de mise en forme conditionnelle sont conservées après conversion. La recette manuelle dans l'interface graphique et le test indépendant restent à faire. Le modèle n'est pas commercialisable à ce stade.
+
+La base nationale de prospection n'a pas été modifiée ni revalidée individuellement le 16/12/2026. Aucun besoin commercial n'est confirmé et aucun contact n'a été effectué.
+
+---
+
 ## Point de contrôle — 15 décembre 2026
 
 Le site public a été relu le 15/12/2026 : l'accueil et le catalogue répondent. Le catalogue public et celui de la branche `main` affichent tous deux la version du 14/12/2026 ; aucun décalage n'a été constaté lors de ce contrôle. Cette observation ne permet pas de confirmer le mécanisme de déploiement ni d'attribuer une exécution GitHub Actions au dernier commit.
