@@ -1,3 +1,15 @@
+## Point de contrôle — 17 décembre 2026
+
+Le commit de la branche `main` a été relu via l'API GitHub : `e72846c5926112b507126d71523b4f190fb29837` (dernier commit connu au début du contrôle). Le catalogue du dépôt et le catalogue public affichent tous deux la date du 16/12/2026 ; l'accueil et le catalogue publics sont accessibles. Le contenu public est cohérent avec le dépôt sur les offres et les limites du prototype stock. Aucun déploiement postérieur au commit du 16/12 n'est attendu puisque le dépôt n'a pas été modifié pendant cette vérification.
+
+Le classeur local `Tableaux_Methodes_Suivi_Stock_v0.1.ods` a été réellement ouvert et converti avec LibreOffice le 17/12/2026. La conversion confirme les trois onglets (Articles, Mouvements, Lisez-moi), les plages préparées (500 lignes d'articles et 1 000 mouvements), une validation de données dans Articles, trois dans Mouvements et une règle conditionnelle dans Articles. Après recalcul, les valeurs observées sont ART-001 : stock 8 / OK ; ART-002 : stock 2 / À COMMANDER ; ART-003 : stock 3 / OK ; une ligne article vide conserve des cellules calculées vides. Les formules sont présentes et les valeurs calculées sont lisibles après conversion.
+
+Cette vérification est un contrôle automatisé par conversion/recalcul, pas une recette manuelle en interface graphique ni un test indépendant. Le stock négatif n'est pas bloqué, les doublons ne sont pas contrôlés et Excel n'est pas certifié. Le modèle reste une démonstration non commercialisable. Le fichier ODS est présent dans la conversation, mais n'est pas publié dans le dépôt ni téléchargeable depuis le site public.
+
+La base nationale de prospection n'a pas été modifiée ni revalidée individuellement. Aucun besoin commercial n'est confirmé et aucun contact n'a été effectué.
+
+---
+
 ## Point de contrôle — 16 décembre 2026
 
 Le dépôt a été relu le 16/12/2026. Le dernier commit retrouvé avant les modifications de cette session est 618619320d91c5f14acd81eba69124ab228d2490. Le catalogue du dépôt a été daté du 16/12/2026. Les pages GitHub Pages n'ont pas pu être ouvertes par l'outil de consultation pendant ce contrôle ; la publication de cette version n'est donc pas confirmée. Aucune exécution GitHub Actions déclenchée par push n'a été retournée pour le commit de référence.
