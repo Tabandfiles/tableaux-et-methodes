@@ -1,6 +1,6 @@
 # Suivi de stock — modèle de démonstration v0.1
 
-**Statut au 16/12/2026 :** un classeur ODS de démonstration a été généré avec trois onglets (Articles, Mouvements, Lisez-moi), puis ouvert et reconverti avec LibreOffice en mode sans interface pour vérifier les calculs et la conservation des validations. Il ne constitue pas encore un produit commercial certifié.
+**Statut au 17/12/2026 :** classeur ODS local de démonstration contrôlé par ouverture et conversion/recalcul avec LibreOffice. Il comporte trois onglets (Articles, Mouvements, Lisez-moi). Il ne constitue pas encore un produit commercial certifié.
 
 ## Structure
 - **Articles** : une ligne par référence, stock initial, cumuls calculés, stock théorique, seuil et alerte.
@@ -8,16 +8,18 @@
 - **Lisez-moi** : mode d'emploi, limites et scénarios.
 - Capacité préparée : 500 lignes d'articles et 1 000 lignes de mouvements.
 
-## Contrôles automatisés réellement effectués
-Le fichier ODS a été ouvert puis converti par LibreOffice Calc en XLSX pour relire les valeurs calculées :
+## Contrôle automatisé effectué le 17/12/2026
+Le fichier ODS a été ouvert et converti par LibreOffice en XLSX ; les valeurs recalculées ont ensuite été relues :
 - ART-001 : 12 initiaux + 5 entrées - 9 sorties = **8**, alerte **OK** (seuil 5).
 - ART-002 : 8 initiaux + 0 entrée - 6 sorties = **2**, alerte **À COMMANDER** (seuil 3).
 - ART-003 : 3 initiaux + 0 entrée - 0 sortie = **3**, alerte **OK** (seuil 2).
-- Une ligne article vide reste vide : pas d'alerte parasite.
-- Les formules ont été conservées après conversion.
-- Les validations de données ont été retrouvées sur Articles (1 règle) et Mouvements (3 règles) ; une règle de mise en forme conditionnelle a été retrouvée sur Articles.
+- Une ligne article vide conserve ses cellules calculées vides.
+- Les formules sont présentes et les valeurs calculées sont lisibles après recalcul.
+- Les validations de données sont retrouvées : 1 règle dans Articles et 3 dans Mouvements.
+- Une règle de mise en forme conditionnelle est retrouvée dans Articles.
+- Les trois onglets et les plages préparées (500 lignes Articles, 1 000 lignes Mouvements) sont présents.
 
-Ces contrôles ne remplacent pas un test manuel dans l'interface graphique ni un test utilisateur indépendant.
+Ce contrôle automatise une ouverture, conversion et recalcul ; il ne remplace pas un test manuel dans l'interface graphique ni un test utilisateur indépendant.
 
 ## Limites
 - Le stock négatif est calculé mais pas bloqué automatiquement.
@@ -26,6 +28,7 @@ Ces contrôles ne remplacent pas un test manuel dans l'interface graphique ni un
 - Les listes de validation, filtres et règles doivent être vérifiés manuellement après saisie réelle.
 - Compatibilité Microsoft Excel non certifiée.
 - Les données d'exemple sont fictives.
+- Le classeur ODS est un fichier de démonstration local ; il n'est pas publié dans le dépôt ni téléchargeable depuis le site public.
 
 ## Recette manuelle restante
 1. Ouvrir le fichier ODS dans l'interface graphique de Calc.
