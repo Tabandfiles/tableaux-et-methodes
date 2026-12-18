@@ -1,3 +1,15 @@
+## Point de contrôle — 18 décembre 2026
+
+Le contrôle du 18/12/2026 a confirmé que l'accueil et le catalogue publics répondent et que le catalogue public correspondait à la version du dépôt datée du 16/12/2026 avant les modifications de cette session. La recherche d'exécutions GitHub Actions pour le commit de référence du 17/12, événement `push`, retourne zéro workflow ; cela ne prouve pas l'absence de publication Pages, qui peut être configurée depuis une branche. Aucun paramètre de publication n'a été modifié.
+
+Le classeur `Tableaux_Methodes_Suivi_Stock_v0.1.ods` existe localement dans l'espace de travail et a été converti par LibreOffice en XLSX pour inspection structurelle le 18/12/2026 : trois feuilles, une validation dans Articles, trois dans Mouvements, une règle conditionnelle et formules de cumul/stock/alerte présentes. Les valeurs d'exemple restent 8 / OK, 2 / À COMMANDER et 3 / OK. Cette vérification ne remplace ni les tests manuels interactifs ni un test indépendant. Le stock négatif n'est pas bloqué, les doublons ne sont pas contrôlés et le classeur n'est pas commercialisable. Le binaire n'est ni publié dans le dépôt ni téléchargeable depuis le site.
+
+Trois pistes nationales ont été documentées depuis leurs pages Contact officielles dans [pistes-prospection-nationales-18-dec-2026.md](pistes-prospection-nationales-18-dec-2026.md) : Proforclim (Occitanie), FL Énergies (Bretagne) et Altivec (plusieurs implantations). Les sources et réserves sont précisées ; aucun besoin de tableur n'est confirmé et aucun contact n'a été effectué. SLTMB n'est pas retenue comme contact car le numéro publié est libellé « Urgence & Standard ».
+
+Voir le [rapport du 18 décembre](controle-projet-18-dec-2026.md).
+
+---
+
 ## Point de contrôle — 17 décembre 2026
 
 Le commit de la branche `main` a été relu via l'API GitHub : `e72846c5926112b507126d71523b4f190fb29837` (dernier commit connu au début du contrôle). Le catalogue du dépôt et le catalogue public affichent tous deux la date du 16/12/2026 ; l'accueil et le catalogue publics sont accessibles. Le contenu public est cohérent avec le dépôt sur les offres et les limites du prototype stock. Aucun déploiement postérieur au commit du 16/12 n'est attendu puisque le dépôt n'a pas été modifié pendant cette vérification.
