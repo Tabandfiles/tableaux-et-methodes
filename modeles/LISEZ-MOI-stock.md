@@ -41,3 +41,23 @@ Ce contrôle automatise une ouverture, conversion et recalcul ; il ne remplace p
 8. Faire tester le classeur sur un poste indépendant.
 
 **Règle de publication :** ne pas présenter ce modèle comme prêt à livrer avant réussite de la recette manuelle et d'un test indépendant.
+
+
+## Contrôle complémentaire — 19 décembre 2026 : version locale v0.2
+
+Une copie de travail du classeur v0.1 a été améliorée localement puis convertie par LibreOffice en ODS v0.2. Le fichier livré dans la conversation est `Tableaux_Methodes_Suivi_Stock_v0.2.ods` ; il n'est pas publié dans le dépôt et ne remplace pas le fichier de référence sans recette manuelle.
+
+### Corrections apportées dans la copie v0.2
+- L'alerte distingue désormais un stock inférieur à zéro (`STOCK NÉGATIF`) d'un stock positif ou nul sous le seuil (`À COMMANDER`).
+- Une colonne `Contrôle référence` signale `DOUBLON` sur toutes les lignes partageant la même référence.
+- Une validation personnalisée demande une référence unique ; la colonne de contrôle reste un filet de détection si des données sont collées ou importées.
+- Les validations de saisie existantes ont été configurées avec un message d'erreur de type arrêt.
+- Une mise en forme conditionnelle supplémentaire met en évidence les doublons.
+
+### Scénarios recalculés le 19/12/2026 avec LibreOffice
+- Jeu normal : ART-001 = 8 / OK ; ART-002 = 2 / À COMMANDER ; ART-003 = 3 / OK.
+- Copie de diagnostic avec sortie excessive sur ART-001 : stock calculé = -3 et alerte `STOCK NÉGATIF`.
+- Copie de diagnostic avec ART-001 dupliqué : les deux lignes portent `DOUBLON`.
+- Après conversion ODS → XLSX : 3 feuilles ; 2 validations dans Articles ; 3 dans Mouvements ; 2 règles conditionnelles dans Articles ; formules jusqu'aux lignes de capacité.
+
+Ces scénarios ont été exécutés sur des copies temporaires, pas sur le fichier ODS de démonstration original. Les clics réels dans l'interface Calc, le tri/filtrage manuel, le copier-coller utilisateur, la sauvegarde/réouverture par un testeur indépendant et Excel restent à tester. Le modèle reste non commercialisable.
