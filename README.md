@@ -1,3 +1,13 @@
+## Point de contrôle — 19 décembre 2026
+
+Le 19/12/2026, une copie locale du classeur de stock v0.1 a été améliorée puis convertie en ODS v0.2. Les tests de recalcul sur copies temporaires distinguent désormais le stock négatif (`STOCK NÉGATIF`) de l'alerte de seuil et signalent les références en double. Les résultats normaux (8 / OK, 2 / À COMMANDER, 3 / OK), le cas de stock négatif (-3 / STOCK NÉGATIF) et le cas de doublon (les deux lignes signalées) ont été relus après recalcul LibreOffice. Le binaire v0.2 est joint à la conversation, non publié dans le dépôt. La recette au clic, les filtres/tri, le copier-coller, le test indépendant et Excel restent à faire ; le produit n'est pas commercialisable.
+
+Le contrôle du site public du 19/12 n'a pas abouti : l'outil de consultation a renvoyé une erreur interne / URL inaccessible pour l'accueil et le catalogue. Le catalogue de la branche `main` est toujours daté du 18/12/2026. Aucune exécution GitHub Actions `push` n'a été retournée pour le commit de référence du 18/12 ; le mode Pages n'est pas identifié et n'a pas été modifié. Voir le [rapport du 19 décembre](controle-projet-19-dec-2026.md).
+
+La base de prospection n'a pas été modifiée ni revalidée individuellement le 19/12. Aucun besoin commercial n'est confirmé et aucun contact n'a été effectué.
+
+---
+
 ## Point de contrôle — 18 décembre 2026
 
 Le contrôle du 18/12/2026 a confirmé que l'accueil et le catalogue publics répondent et que le catalogue public correspondait à la version du dépôt datée du 16/12/2026 avant les modifications de cette session. La recherche d'exécutions GitHub Actions pour le commit de référence du 17/12, événement `push`, retourne zéro workflow ; cela ne prouve pas l'absence de publication Pages, qui peut être configurée depuis une branche. Aucun paramètre de publication n'a été modifié.
