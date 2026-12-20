@@ -1,3 +1,15 @@
+## Contrôle du 20 décembre 2026 — classeur local v0.2
+
+Le fichier `/mnt/data/Tableaux_Methodes_Suivi_Stock_v0.2.ods` existe dans l'espace de travail. Sa conversion ODS → XLSX par LibreOffice a réussi. Inspection du fichier converti :
+- 3 feuilles : Articles, Mouvements, Lisez-moi ;
+- Articles : en-tête + 500 lignes préparées, 13 colonnes, 2 validations et 2 règles conditionnelles ;
+- Mouvements : en-tête + 1 000 lignes préparées, 7 colonnes et 3 validations ;
+- formules de cumul des mouvements et de stock théorique présentes dans les lignes préparées.
+
+Les tests normaux, négatifs et doublons précédemment documentés ont été exécutés le 19/12 sur des copies temporaires. Le contrôle du 20/12 est structurel et ne constitue pas une nouvelle recette fonctionnelle. Les manipulations au clic, le tri, les filtres, les collages, la sauvegarde/réouverture et le test indépendant restent à effectuer. Excel n'est pas certifié. Le binaire demeure local, non publié dans le dépôt et non téléchargeable publiquement.
+
+Le catalogue a été mis à jour au 20/12/2026 : le suivi de stock est toujours indisponible à la commande et à la livraison, mais son état local v0.2 et ses contrôles automatisés sont décrits sans les présenter comme une validation finale.
+
 # Suivi de stock — modèle de démonstration v0.1
 
 **Statut au 17/12/2026 :** classeur ODS local de démonstration contrôlé par ouverture et conversion/recalcul avec LibreOffice. Il comporte trois onglets (Articles, Mouvements, Lisez-moi). Il ne constitue pas encore un produit commercial certifié.
