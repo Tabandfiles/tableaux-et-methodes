@@ -1,3 +1,15 @@
+## Contrôle du 20 décembre 2026 — classeur local v0.2
+
+Le fichier `/mnt/data/Tableaux_Methodes_Suivi_Stock_v0.2.ods` existe dans l'espace de travail. Sa conversion ODS → XLSX par LibreOffice a réussi. Inspection du fichier converti :
+- 3 feuilles : Articles, Mouvements, Lisez-moi ;
+- Articles : en-tête + 500 lignes préparées, 13 colonnes, 2 validations et 2 règles conditionnelles ;
+- Mouvements : en-tête + 1 000 lignes préparées, 7 colonnes et 3 validations ;
+- formules de cumul des mouvements et de stock théorique présentes dans les lignes préparées.
+
+Les tests normaux, négatifs et doublons précédemment documentés ont été exécutés le 19/12 sur des copies temporaires. Le contrôle du 20/12 est structurel et ne constitue pas une nouvelle recette fonctionnelle. Les manipulations au clic, le tri, les filtres, les collages, la sauvegarde/réouverture et le test indépendant restent à effectuer. Excel n'est pas certifié. Le binaire demeure local, non publié dans le dépôt et non téléchargeable publiquement.
+
+Le catalogue a été mis à jour au 20/12/2026 : le suivi de stock est toujours indisponible à la commande et à la livraison, mais son état local v0.2 et ses contrôles automatisés sont décrits sans les présenter comme une validation finale.
+
 ## Point de contrôle — 19 décembre 2026
 
 Le 19/12/2026, une copie locale du classeur de stock v0.1 a été améliorée puis convertie en ODS v0.2. Les tests de recalcul sur copies temporaires distinguent désormais le stock négatif (`STOCK NÉGATIF`) de l'alerte de seuil et signalent les références en double. Les résultats normaux (8 / OK, 2 / À COMMANDER, 3 / OK), le cas de stock négatif (-3 / STOCK NÉGATIF) et le cas de doublon (les deux lignes signalées) ont été relus après recalcul LibreOffice. Le binaire v0.2 est joint à la conversation, non publié dans le dépôt. La recette au clic, les filtres/tri, le copier-coller, le test indépendant et Excel restent à faire ; le produit n'est pas commercialisable.
