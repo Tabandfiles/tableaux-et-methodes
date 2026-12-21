@@ -73,3 +73,28 @@ Une copie de travail du classeur v0.1 a été améliorée localement puis conver
 - Après conversion ODS → XLSX : 3 feuilles ; 2 validations dans Articles ; 3 dans Mouvements ; 2 règles conditionnelles dans Articles ; formules jusqu'aux lignes de capacité.
 
 Ces scénarios ont été exécutés sur des copies temporaires, pas sur le fichier ODS de démonstration original. Les clics réels dans l'interface Calc, le tri/filtrage manuel, le copier-coller utilisateur, la sauvegarde/réouverture par un testeur indépendant et Excel restent à tester. Le modèle reste non commercialisable.
+
+
+## Contrôle complémentaire — 21 décembre 2026
+
+Le fichier ODS local `Tableaux_Methodes_Suivi_Stock_v0.2.ods` a été converti en XLSX par LibreOffice, puis inspecté avec lecture des formules et des valeurs recalculées.
+
+### Structure observée
+- Feuilles : Articles, Mouvements, Lisez-moi.
+- Articles : 501 lignes (en-tête + 500 lignes préparées), 13 colonnes, 2 validations et 2 règles conditionnelles.
+- Mouvements : 1 001 lignes (en-tête + 1 000 lignes préparées), 7 colonnes et 3 validations.
+- Les formules de cumul Entrées/Sorties, stock calculé, alerte et contrôle de doublon sont présentes.
+
+### Scénarios recalculés dans des copies temporaires
+- Jeu nominal : ART-001 = 8 / OK ; ART-002 = 2 / À COMMANDER ; ART-003 = 3 / OK.
+- Stock négatif : ajout temporaire d'une sortie de 20 unités pour ART-001 dans la première ligne de mouvement libre ; résultat recalculé = -12 / STOCK NÉGATIF.
+- Doublon : duplication temporaire de la référence ART-001 sur une deuxième ligne Article ; les deux lignes retournent DOUBLON.
+
+Ces scénarios ont été exécutés sur des copies de travail converties/recalculées avec LibreOffice. Le fichier ODS source n'a pas été modifié par les tests. Cette vérification automatisée ne prouve pas que la saisie manuelle est bloquée dans toutes les situations : les validations peuvent être contournées par certains collages/imports. La colonne de contrôle signale les anomalies, elle ne remplace pas un contrôle opérationnel.
+
+### Toujours non validé
+- Manipulations au clic dans l'interface graphique de Calc par un utilisateur.
+- Tri, filtres, collages de plages et comportement après suppression/modification de lignes.
+- Sauvegarde puis fermeture/réouverture manuelle par un testeur.
+- Test indépendant sur un autre poste et compatibilité Microsoft Excel.
+- Le classeur reste un prototype local, non publié dans le dépôt et non disponible à la commande ou à la livraison.
