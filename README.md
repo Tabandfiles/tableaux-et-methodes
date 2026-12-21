@@ -1,3 +1,7 @@
+## Contrôle du 21 décembre 2026 — recette automatisée complémentaire du stock v0.2
+
+Le classeur local `Tableaux_Methodes_Suivi_Stock_v0.2.ods` a été converti par LibreOffice et inspecté : 3 feuilles, 500 lignes Articles préparées, 1 000 lignes Mouvements préparées, 2 validations et 2 règles conditionnelles dans Articles, 3 validations dans Mouvements. Sur des copies temporaires recalculées : jeu nominal ART-001 = 8 / OK, ART-002 = 2 / À COMMANDER, ART-003 = 3 / OK ; sortie excessive sur ART-001 = -12 / STOCK NÉGATIF ; doublon ART-001 = DOUBLON sur les deux lignes. Le fichier source n'a pas été modifié par les tests. Ces contrôles automatisés ne remplacent pas la recette au clic, le tri/filtres/collages, la sauvegarde-réouverture et le test indépendant. Le classeur reste local, non publié et non commercialisable. Voir [le rapport du 21 décembre](controle-projet-21-dec-2026.md).
+
 ## Contrôle du 20 décembre 2026 — classeur local v0.2
 
 Le fichier `/mnt/data/Tableaux_Methodes_Suivi_Stock_v0.2.ods` existe dans l'espace de travail. Sa conversion ODS → XLSX par LibreOffice a réussi. Inspection du fichier converti :
