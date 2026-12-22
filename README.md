@@ -1,3 +1,11 @@
+## Contrôle du 22 décembre 2026
+
+Le 22/12/2026, quatre pistes nationales ont été documentées depuis leurs pages officielles dans [qualification-prospects-national-22-dec-2026.md](qualification-prospects-national-22-dec-2026.md) : Sanitherm (Bretagne), Entreprise Bedel (Bretagne), SAS Lancelot (Normandie) et Entreprise Perry (Nouvelle-Aquitaine). Les coordonnées professionnelles publiées et les URL sources sont indiquées. Pour les quatre, le besoin de tableur reste « Non - inconnu » et aucun contact n'a été effectué.
+
+La page d'accueil du dépôt a été corrigée : elle indiquait encore une cible de 100 références / 500 mouvements pour le stock, alors que le prototype local v0.2 prépare 500 lignes Articles et 1 000 lignes Mouvements. La formulation précise désormais qu'il s'agit de plages préparées et non d'une capacité certifiée. Après le commit, le site public répond mais sert encore l'ancienne description ; le catalogue public reste daté du 20/12/2026. Aucun workflow Actions « push » n'a été retrouvé pour le commit contrôlé. La configuration Pages n'est pas accessible avec les actions disponibles et n'a pas été modifiée.
+
+Le classeur ODS v0.2 n'a pas fait l'objet d'une nouvelle recette aujourd'hui : les tests automatisés sur copies du 21/12 restent les derniers contrôles. Le prototype demeure non publié et non commercialisable. Voir le [rapport du 22 décembre](controle-projet-22-dec-2026.md).
+
 ## Contrôle du 21 décembre 2026 — recette automatisée complémentaire du stock v0.2
 
 Le classeur local `Tableaux_Methodes_Suivi_Stock_v0.2.ods` a été converti par LibreOffice et inspecté : 3 feuilles, 500 lignes Articles préparées, 1 000 lignes Mouvements préparées, 2 validations et 2 règles conditionnelles dans Articles, 3 validations dans Mouvements. Sur des copies temporaires recalculées : jeu nominal ART-001 = 8 / OK, ART-002 = 2 / À COMMANDER, ART-003 = 3 / OK ; sortie excessive sur ART-001 = -12 / STOCK NÉGATIF ; doublon ART-001 = DOUBLON sur les deux lignes. Le fichier source n'a pas été modifié par les tests. Ces contrôles automatisés ne remplacent pas la recette au clic, le tri/filtres/collages, la sauvegarde-réouverture et le test indépendant. Le classeur reste local, non publié et non commercialisable. Voir [le rapport du 21 décembre](controle-projet-21-dec-2026.md).
