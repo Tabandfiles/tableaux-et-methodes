@@ -1,3 +1,11 @@
+## Contrôle du 23 décembre 2026
+
+Le dépôt public `Tabandfiles/tableaux-et-methodes` est sur la branche `main` ; l'intégration dispose de l'autorisation `push`. Le catalogue a été actualisé le 23/12/2026 avec les derniers résultats de recette automatisée disponibles pour le stock v0.2 (tests sur copies temporaires du 21/12 : valeurs nominales 8 / 2 / 3, sortie excessive signalée `STOCK NÉGATIF`, doublon signalé sur les deux lignes). Les essais interactifs, filtres/tri, collages, sauvegarde-réouverture et test indépendant restent à faire ; le prototype n'est pas commercialisable.
+
+Cinq nouvelles pistes ont été documentées depuis des pages officielles consultées le 23/12/2026 dans [qualification-prospects-national-23-dec-2026.md](qualification-prospects-national-23-dec-2026.md) : Techni Froid Service (Guadeloupe), SOCOMECO (Guadeloupe), EDHD Hydro-Maintenance et Meersschaert (Hauts-de-France), Mannino Plomberie (Corse). Les coordonnées professionnelles et URL sources sont indiquées. Pour les cinq, le besoin de tableur reste « Non — inconnu » et aucun contact n'a été effectué.
+
+Le contrôle indépendant de GitHub Pages du 23/12 a retrouvé l'accueil public accessible, mais le catalogue servi affiche encore le 20/12/2026 après le commit qui actualise le catalogue du dépôt au 23/12/2026. La lecture du catalogue public est donc en retard. Aucun workflow Actions « push » n'a été retourné pour le commit de mise à jour ; cela ne suffit pas à déterminer si Pages publie depuis une branche ou via Actions. Les paramètres Pages ne sont pas modifiés à l'aveugle. Voir le commit catalogue et le document de qualification dans l'historique GitHub.
+
 ## Contrôle du 22 décembre 2026
 
 Le 22/12/2026, quatre pistes nationales ont été documentées depuis leurs pages officielles dans [qualification-prospects-national-22-dec-2026.md](qualification-prospects-national-22-dec-2026.md) : Sanitherm (Bretagne), Entreprise Bedel (Bretagne), SAS Lancelot (Normandie) et Entreprise Perry (Nouvelle-Aquitaine). Les coordonnées professionnelles publiées et les URL sources sont indiquées. Pour les quatre, le besoin de tableur reste « Non - inconnu » et aucun contact n'a été effectué.
