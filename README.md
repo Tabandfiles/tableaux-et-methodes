@@ -1,3 +1,15 @@
+## Contrôle du 24 décembre 2026
+
+Le contrôle indépendant de GitHub et du site public du 24/12/2026 confirme que le dépôt est public, actif, sur la branche `main`, avec GitHub Pages activé (`has_pages=true`) et des droits d'écriture disponibles pour la connexion. Le dernier commit avant les modifications du 24/12 était `58fab28a8035385a68d1f6d5151e496e732aca13`, daté du 23/12/2026 à 18:42:42 UTC. L'historique visible contient trois commits du 23/12. Le dossier `.github` est absent (404 à la lecture des chemins .github et .github/workflows) ; aucun workflow GitHub Actions de publication n'est donc présent dans ces chemins. Le mode de publication Pages depuis une branche reste plausible, mais la configuration détaillée n'a pas été lue.
+
+Le site public a été récupéré avec un navigateur de lecture indépendant le 24/12/2026 : accueil et catalogue accessibles, avec `Last-Modified: Wed, 23 Dec 2026 18:43:48 GMT`. Le catalogue public et le dépôt présentaient le même contenu fonctionnel au 23/12, mais son pied de page disait encore « référence actualisée au 20 décembre » alors que l'en-tête et le tableau indiquaient le 23/12. Cette incohérence de date a été corrigée dans `catalogue.html` au 24/12 ; le déploiement de cette correction doit encore être confirmé après propagation.
+
+Le prototype de stock ODS v0.2 n'a pas été retesté pendant ce contrôle. Les derniers résultats automatisés connus restent ceux du 21/12 sur copies temporaires ; recette interactive, sauvegarde/réouverture et test indépendant toujours en attente. Aucun prospect ajouté ni requalifié dans cette session ; aucun besoin n'est confirmé et aucun contact effectué.
+
+Voir le [rapport de contrôle du 24 décembre](controle-projet-24-dec-2026.md).
+
+---
+
 ## Contrôle du 23 décembre 2026
 
 Le dépôt public `Tabandfiles/tableaux-et-methodes` est sur la branche `main` ; l'intégration dispose de l'autorisation `push`. Le catalogue a été actualisé le 23/12/2026 avec les derniers résultats de recette automatisée disponibles pour le stock v0.2 (tests sur copies temporaires du 21/12 : valeurs nominales 8 / 2 / 3, sortie excessive signalée `STOCK NÉGATIF`, doublon signalé sur les deux lignes). Les essais interactifs, filtres/tri, collages, sauvegarde-réouverture et test indépendant restent à faire ; le prototype n'est pas commercialisable.
