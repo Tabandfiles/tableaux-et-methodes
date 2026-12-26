@@ -1,3 +1,15 @@
+## Contrôle du 26 décembre 2026
+
+Le contrôle du 26/12/2026 confirme que l'accueil et le catalogue GitHub Pages sont accessibles via lecture indépendante. Le catalogue public indique la version du 24/12/2026 et renvoie le même contenu fonctionnel que le fichier `catalogue.html` de `main` ; son en-tête HTTP `Last-Modified` est le 25/12/2026 à 18:22:09 UTC. Le dernier commit observé avant ce rapport est `935c6bf7d6b892921ada09d00e2c0cd12696f735` (25/12/2026 à 18:21:20 UTC).
+
+Une recette complémentaire du classeur ODS v0.2 a été exécutée le 26/12 dans LibreOffice via UNO, uniquement sur une copie temporaire : ART-001 démarre à 8 / OK ; une sortie additionnelle de 20 produit -12 / STOCK NÉGATIF ; l'ajout d'une référence ART-001 dupliquée signale DOUBLON sur les deux lignes. Après enregistrement, fermeture et réouverture de la copie ODS, le stock négatif et les deux alertes DOUBLON sont conservés. Les validations de référence unique, de référence de mouvement, de type Entrée/Sortie et de quantité entière positive ont été inspectées. Le fichier source n'a pas été modifié.
+
+Ces essais ne valident pas encore le tri, les filtres, les collages multi-cellules, les références inexistantes, le parcours manuel complet au clic, le test indépendant ni Excel. Le prototype reste non disponible à la commande et à la livraison. La base nationale de prospection n'a pas été modifiée : les deux dernières entrées sont TEMPEA (Grand Est) et Team Piscines (La Réunion), datées du 25/12 ; aucun besoin n'est confirmé et aucun contact n'a été effectué.
+
+Voir le [rapport détaillé du 26 décembre](controle-projet-26-dec-2026.md).
+
+---
+
 ## Contrôle du 24 décembre 2026
 
 Le contrôle indépendant de GitHub et du site public du 24/12/2026 confirme que le dépôt est public, actif, sur la branche `main`, avec GitHub Pages activé (`has_pages=true`) et des droits d'écriture disponibles pour la connexion. Le dernier commit avant les modifications du 24/12 était `58fab28a8035385a68d1f6d5151e496e732aca13`, daté du 23/12/2026 à 18:42:42 UTC. L'historique visible contient trois commits du 23/12. Le dossier `.github` est absent (404 à la lecture des chemins .github et .github/workflows) ; aucun workflow GitHub Actions de publication n'est donc présent dans ces chemins. Le mode de publication Pages depuis une branche reste plausible, mais la configuration détaillée n'a pas été lue.
