@@ -1,3 +1,7 @@
+## Prospection nationale — ajout du 26 décembre 2026
+
+Une piste professionnelle supplémentaire a été vérifiée sur les pages officielles de RH Plomberie Chauffage (Critot, Normandie) : contact@rhplomberie.fr et 07 55 15 08 31. Les URL officielles, la date de vérification, l'adresse publiée et les réserves sont consignées dans [la fiche de qualification](qualification-prospects-national-26-dec-2026.md) et dans `suivi-prospection.csv`. Le besoin de tableur est « Non - inconnu » ; aucun contact n'a été effectué.
+
 ## Contrôle du 26 décembre 2026
 
 Le contrôle du 26/12/2026 confirme que l'accueil et le catalogue GitHub Pages sont accessibles via lecture indépendante. Le catalogue public indique la version du 24/12/2026 et renvoie le même contenu fonctionnel que le fichier `catalogue.html` de `main` ; son en-tête HTTP `Last-Modified` est le 25/12/2026 à 18:22:09 UTC. Le dernier commit observé avant ce rapport est `935c6bf7d6b892921ada09d00e2c0cd12696f735` (25/12/2026 à 18:21:20 UTC).
