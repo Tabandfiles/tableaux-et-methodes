@@ -1,3 +1,19 @@
+## Contrôle du 29 décembre 2026
+
+Le dépôt public est actif sur la branche `main`. Le dernier commit observé avant ce contrôle est `db4c85805cf9e3c7a723bf70f1e6d87fc2dc8e65`, daté du 28/12/2026 à 18:10:55 UTC. Le dépôt indique `has_pages=true`, `default_branch=main`, `archived=false`, et la connexion dispose des permissions `push` et `admin`. Le dépôt est public.
+
+Le site GitHub Pages a été récupéré par lecture indépendante le 29/12/2026. L'accueil et le catalogue sont accessibles. Les deux réponses indiquent `Last-Modified: Mon, 28 Dec 2026 18:11:49 GMT`. Le contenu publié correspond au contenu courant du dépôt : l'accueil présente le service à distance partout en France, le cadrage du Tableau simple et les prototypes automatisés comme non disponibles à la livraison ; le catalogue indique une référence au 27/12/2026. Aucun décalage entre les pages publiques récupérées et les fichiers du dépôt n'a été observé. L'ouverture par le navigateur web standard a échoué, mais la lecture indépendante a réussi ; ce n'est donc pas un échec d'accès du site.
+
+Le dernier commit du 28/12 contient le rapport de contrôle du 28/12 et la correction de date du catalogue. Le présent contrôle n'a pas modifié le contenu commercial du site. L'endpoint GitHub permettant de lire les paramètres Pages et la liste des workflows Actions n'a pas été accepté par l'outil GitHub dans cette session ; le mode précis de publication n'est donc pas confirmé ici.
+
+Le fichier local `Tableaux_Methodes_Suivi_Stock_v0.2.ods` est présent dans l'espace de travail. Une copie a été convertie le 29/12/2026 avec LibreOffice 25.2.3.2 en XLSX. L'inspection du fichier converti confirme 3 feuilles (Articles, Mouvements, Lisez-moi), 2 500 formules dans la feuille Articles, 3 validations de données dans Articles, 4 dans Mouvements et 2 règles de mise en forme conditionnelle dans Articles. Ce contrôle confirme la conversion et la conservation d'éléments structurels ; il ne valide pas les manipulations interactives, les calculs après saisie réelle, les tris/filtres/collages, l'impression physique, Excel en usage réel ni un test indépendant. Le fichier source n'a pas été modifié. Le prototype reste non disponible à la commande et à la livraison.
+
+Aucune nouvelle entreprise n'a été ajoutée ou requalifiée pendant ce contrôle. Les coordonnées déjà présentes dans la base ne sont pas réputées revalidées par cette session. Aucun besoin commercial n'est confirmé et aucun contact n'a été effectué.
+
+Garde-fous maintenus : aucun e-mail commercial envoyé, aucun appel effectué, aucune dépense engagée, aucun engagement juridique pris.
+
+---
+
 ## Prospection nationale — ajout du 26 décembre 2026
 
 Une piste professionnelle supplémentaire a été vérifiée sur les pages officielles de RH Plomberie Chauffage (Critot, Normandie) : contact@rhplomberie.fr et 07 55 15 08 31. Les URL officielles, la date de vérification, l'adresse publiée et les réserves sont consignées dans [la fiche de qualification](qualification-prospects-national-26-dec-2026.md) et dans `suivi-prospection.csv`. Le besoin de tableur est « Non - inconnu » ; aucun contact n'a été effectué.
