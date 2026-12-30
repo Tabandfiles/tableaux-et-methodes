@@ -38,3 +38,15 @@ Aucune nouvelle entreprise n'a été ajoutée ou requalifiée pendant ce contrô
 ## Garde-fous
 
 Aucun e-mail commercial envoyé, aucun appel effectué, aucune dépense engagée, aucun engagement juridique pris.
+
+## Prospection nationale — ajout du 30 décembre 2026
+
+Deux pistes corses ont été vérifiées sur les sites officiels et ajoutées à `suivi-prospection.csv` :
+- SariH2O, Corse-du-Sud : secretariat@sarih2o.fr, 04 95 26 49 40, coordonnées publiées sur https://sarih2o.fr/ ; commune du siège non confirmée.
+- Climaticorse, Linguizzetta (Haute-Corse) : climaticorse@wanadoo.fr, 04 95 38 83 57, adresse et coordonnées publiées sur https://www.climaticorse.fr/contact.
+
+Les deux besoins de tableur restent inconnus ; aucun contact n'a été effectué. La fiche de qualification est `qualification-prospects-corse-30-dec-2026.md`.
+
+## Publication après actualisation du catalogue
+
+Le fichier `catalogue.html` dans `main` a été actualisé au 30/12/2026. Une lecture publique immédiatement après les commits a toutefois encore renvoyé l'ancien contenu au 27/12/2026 avec `Last-Modified: Tue, 29 Dec 2026 18:24:48 GMT`. La publication du nouveau catalogue n'est donc pas encore confirmée ; ne pas annoncer la mise à jour comme visible publiquement tant que le contrôle live ne la constate pas.
